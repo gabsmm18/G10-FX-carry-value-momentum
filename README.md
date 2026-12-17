@@ -1,4 +1,5 @@
 # G10 FX Carry, Value and Momentum: Can Diversifying Signals Fix the Carry Trade?
+*Part of my portfolio of systematic macro strategies. See also the [Macro Strategy Monitor](https://gabsmm18.github.io/Macro-Strategy-Monitor/), which tracks all strategies weekly.*
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabsmm18/g10-fx-carry-value-momentum/blob/main/notebooks/fx_carry_value_momentum.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
@@ -244,20 +245,6 @@ Reading: long the commodity bloc (AUD, NOK) and a cheap NZD; short the low-yield
 - **CPI-based value** is a crude PPP measure. A behavioural equilibrium exchange rate (BEER), using terms of trade and productivity, would be a natural upgrade.
 - **Next step**: combine both remedies, using the composite for the ranking and a 3-month momentum or volatility filter as a crash overlay. The evidence above suggests the two are complementary.
 
----
-
-## 7. How to run
-
-1. Open the notebook in Colab with the badge at the top.
-2. Get a free API key from [FRED](https://fred.stlouisfed.org/docs/api/api_key.html) and add it in **Colab Secrets** as `FRED_API_KEY`. Never paste it into the notebook.
-3. Run all cells. Downloads are cached in `data_cache/`.
-
-```
-├── notebooks/fx_carry_value_momentum.ipynb   # full analysis with outputs
-├── src/fx_cvm.py                             # data pipeline, signals, backtest, statistics
-├── figures/                                  # charts used in this README
-└── requirements.txt
-```
 
 ---
 
@@ -272,6 +259,4 @@ Reading: long the commodity bloc (AUD, NOK) and a cheap NZD; short the low-yield
 
 ---
 
-*Part of my portfolio of systematic macro strategies. See also the [Macro Strategy Monitor](https://gabsmm18.github.io/Macro-Strategy-Monitor/), which tracks all strategies weekly.*
-
-Mattia Mariani · MSc Applied Economics and Finance, Copenhagen Business School · mattia.mariani02@gmail.com
+Mattia Mariani  · mattia.mariani02@gmail.com
